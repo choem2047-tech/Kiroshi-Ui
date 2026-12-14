@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "kiroshihud",
+  "version": "${version}",
+  "name": "Kiroshi Optics HUD",
+  "description": "Authentic Cyberpunk 2077 Kiroshi Optics tactical HUD overhaul for Minecraft 26.4.",
+  "authors": [
+    "Minhyuk"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.minhyuk.kiroshihud.KiroshiHudClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
